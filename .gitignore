@@ -1,0 +1,21 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environment directories
+Lib/
+Scripts/
+Include/
+share/
+etc/
+pyvenv.cfg
+
+# Local data / secrets
+.env
+chroma_db/
